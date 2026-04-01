@@ -1,0 +1,37 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* контейнер = экран */
+.container {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+
+/* каждая карточка = экран */
+.card {
+  height: 100vh;
+  scroll-snap-align: start;
+
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+
+  border-bottom: 1px solid #000;
+}
+
+/* контент */
+.left {
+  border-right: 1px solid #000;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.right {
+  padding: 40px;
+}
